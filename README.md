@@ -1,12 +1,11 @@
+
 <div align="center">
 
-<img src="./assets/atentarem-terminal-v2.svg" width="100%" alt="ATENTAREM security terminal" />
+# SEU_USUARIO
 
-<br>
+`software development` · `systems programming`
 
-![FOCUS](https://img.shields.io/badge/FOCUS-APPSEC-FF0000?style=for-the-badge&labelColor=000000&color=FF0000)
-![MODE](https://img.shields.io/badge/MODE-BUILD_%2F_BREAK_%2F_HARDEN-FF0000?style=for-the-badge&labelColor=000000&color=FF0000)
-![STATUS](https://img.shields.io/badge/STATUS-LEARNING-FF0000?style=for-the-badge&labelColor=000000&color=FF0000)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1500&color=FF405B&center=true&vCenter=true&width=480&lines=building+software.;understanding+systems.;writing+code+that+matters." />
 
 </div>
 
@@ -14,80 +13,81 @@
 
 ## Identity
 
-I'm self-taught and mostly focused on the security side of software.
+I'm a developer focused on software engineering, systems programming and infrastructure.
 
-These days I'm spending most of my time on **C++**, **AppSec** and **DevSecOps**. I like digging into how things work under the hood, figuring out where they break, and turning what I learn into small tools and labs.
+I enjoy understanding how things work under the hood, building tools and experimenting with different technologies.
 
-> **Currently learning:** C++, application security, defensive automation and reverse engineering.
+Most of my work and interests revolve around Rust, Go, C, JavaScript and Linux environments.
+
+> Currently exploring: systems programming, software architecture and infrastructure.
 
 ---
 
 ## Tech
 
-<div align="center">
+**Languages**
 
-![C++](https://img.shields.io/badge/C++-FF0000?style=for-the-badge&logo=cplusplus&logoColor=000000)
-![JavaScript](https://img.shields.io/badge/JavaScript-FF0000?style=for-the-badge&logo=javascript&logoColor=000000)
-![Node.js](https://img.shields.io/badge/Node.js-FF0000?style=for-the-badge&logo=nodedotjs&logoColor=000000)
-![MySQL](https://img.shields.io/badge/MySQL-FF0000?style=for-the-badge&logo=mysql&logoColor=000000)
-![Git](https://img.shields.io/badge/Git-FF0000?style=for-the-badge&logo=git&logoColor=000000)
+<p>
+<img src="https://img.shields.io/badge/Rust-171014?style=flat&logo=rust&logoColor=FF405B" />
+<img src="https://img.shields.io/badge/Go-171014?style=flat&logo=go&logoColor=FF405B" />
+<img src="https://img.shields.io/badge/JavaScript-171014?style=flat&logo=javascript&logoColor=FF405B" />
+<img src="https://img.shields.io/badge/C-171014?style=flat&logo=c&logoColor=FF405B" />
+</p>
 
-</div>
+**Infrastructure**
+
+<p>
+<img src="https://img.shields.io/badge/AWS-171014?style=flat&logo=amazonwebservices&logoColor=FF405B" />
+<img src="https://img.shields.io/badge/Linux-171014?style=flat&logo=linux&logoColor=FF405B" />
+<img src="https://img.shields.io/badge/Debian-171014?style=flat&logo=debian&logoColor=FF405B" />
+<img src="https://img.shields.io/badge/Docker-171014?style=flat&logo=docker&logoColor=FF405B" />
+</p>
+
+**Tools**
+
+<p>
+<img src="https://img.shields.io/badge/Git-171014?style=flat&logo=git&logoColor=FF405B" />
+<img src="https://img.shields.io/badge/GitHub-171014?style=flat&logo=github&logoColor=FF405B" />
+<img src="https://img.shields.io/badge/Bash-171014?style=flat&logo=gnubash&logoColor=FF405B" />
+<img src="https://img.shields.io/badge/Neovim-171014?style=flat&logo=neovim&logoColor=FF405B" />
+</p>
 
 ---
 
 ## Environment
 
-<div align="center">
-
-![Linux](https://img.shields.io/badge/Linux-FF0000?style=flat-square&logo=linux&logoColor=000000)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-FF0000?style=flat-square&logo=visualstudio&logoColor=000000)
-![VS Code](https://img.shields.io/badge/VS_Code-FF0000?style=flat-square&logo=visualstudiocode&logoColor=000000)
-![GitHub](https://img.shields.io/badge/GitHub-FF0000?style=flat-square&logo=github&logoColor=000000)
-
-</div>
-
 | Current focus | Next up | Exploring |
-| --- | --- | --- |
-| C++ and low-level fundamentals | AppSec labs | Reverse engineering |
-| Cybersecurity | DevSecOps pipelines | Authorized pentesting |
-| Linux | Secure coding | Software analysis |
-| Defensive automation | Security projects | Internals |
+|:--|:--|:--|
+| Rust and Go | Systems projects | Low-level internals |
+| C programming | CLI development | Performance |
+| Linux / Debian | Infrastructure | Software architecture |
+| JavaScript | Backend projects | Development tools |
 
 ---
 
 ## Roadmap
 
-<div align="center">
-
-<img src="./assets/roadmap-ff0000.svg" width="100%" alt="ATENTAREM security roadmap" />
-
-</div>
+- [ ] Build more projects with Rust
+- [ ] Explore advanced systems programming
+- [ ] Develop useful CLI tools
+- [ ] Improve Linux and infrastructure knowledge
+- [ ] Experiment with software architecture
+- [ ] Publish more open-source projects
 
 ---
 
 ## Projects
 
-I'm putting together my first public projects with one rule: every repo should show something I can actually build, test, or explain — not just take up space on the profile.
+I use personal projects to experiment with ideas, learn new concepts and turn them into working software.
 
-Most of what I plan to publish will be around:
-
-- security-focused CLI tools;
-- AppSec labs;
-- defensive automation and DevSecOps;
-- traffic and system analysis;
-- reverse engineering practice;
-- writeups from my own labs or environments I'm allowed to test.
+Some things I'm working on:
 
 ```text
 ~/projects
-├── logwatch-cli             [planned]
-├── secure-pipeline-lab      [planned]
-├── reverse-engineering-lab  [planned]
-└── security-orchestrator    [long-term]
+├── blackhole-simulation    # Rust physics simulation
+├── mini-brain              # Small AI experiment in Rust
+└── more-projects           # In development
 ```
-
-`security-orchestrator` is the long-term project I want to grow into a modular place for security analysis, auditing and automation tooling.
 
 ---
 
@@ -95,11 +95,7 @@ Most of what I plan to publish will be around:
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/atentarem/atentarem/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/atentarem/atentarem/output/github-contribution-grid-snake.svg">
-  <img width="100%" alt="GitHub contribution snake" src="https://raw.githubusercontent.com/atentarem/atentarem/output/github-contribution-grid-snake-dark.svg">
-</picture>
+<img width="100%" src="https://raw.githubusercontent.com/atentarem/atentarem/output/github-snake.svg" alt="Contribution snake" />
 
 </div>
 
@@ -109,18 +105,14 @@ Most of what I plan to publish will be around:
 
 <div align="center">
 
-<a href="https://github.com/atentarem">
-  <img src="https://img.shields.io/badge/GITHUB-atentarem-FF0000?style=for-the-badge&logo=github&logoColor=000000" alt="GitHub" />
-</a>
+`build // explore // understand`
 
-<br><br>
+<br/>
 
-`analyze // create // verify // secure // record`
+<img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&style=flat&color=8f2437&label=PROFILE+VIEWS" />
 
-<br><br>
+<br/><br/>
 
-`© 2026 ATENTAREM // SECURITY LAB`
+`© 2026 SEU_USUARIO`
 
 </div>
-
-> Any security testing or tooling published here is meant for systems I own, isolated labs, or environments where I have explicit permission to test.
